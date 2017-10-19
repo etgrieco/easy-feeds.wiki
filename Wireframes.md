@@ -1,4 +1,4 @@
-General
+# General
 
 ![General Wireframe][general]
 
@@ -7,24 +7,24 @@ Session Form
 ![Session Landing][sessionlanding]
 ![Session Modulo][sessionForm]
 
-User
+# User
 
 ![Profile][profile]
 
-Dashboard/Collections/Feeds/Favorites
+# Dashboard/Collections/Feeds/Favorites
 
 ![Collections][collections]
 ![Feeds][feeds]
 
-Article
+# Article
 
 ![story][story]
 
-Discover (search for new feeds)
+# Discover (search for new feeds)
 
 ![Discover][discover]
 
-BONUS: Search (search for key terms among stories)
+## BONUS: Search (search for key terms among stories)
 
 ![Search][search]
 
