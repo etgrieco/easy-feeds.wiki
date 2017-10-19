@@ -2,7 +2,7 @@
 
 ![General Wireframe][general]
 
-Session Form
+# Session Form
 
 ![Session Landing][sessionlanding]
 ![Session Modulo][sessionForm]
