@@ -11,39 +11,39 @@
 * `/discover/search?{query}` - feed search
 
 ## API Endpoints
-`feeds`
+### `feeds`
 * `GET /api/feeds/` - returns user's feeds data
 * `GET /api/collections/` - returns user's collections info
 * `GET /api/stories/`- returns relevant stories
 * `GET /api/feeds/new` - returns new feeds for user to add
 
-`subscriptions`
+### `subscriptions`
 * `POST /api/subscriptions` - add a subscription
 * `PATCH /api/subscriptions/:id` - edit a subscription
 * `DELETE /api/subscriptions/:id` - delete a subscription
 
-`collections`
+### `collections`
 * `POST /api/collections` - create a collection of feeds
 * `PATCH /api/collections/:id` - update a collection's properties (i.e. title) & subscriptions (belonging feeds)
 * `DELETE /api/collections/:id` - delete a collection
 
-`stories`   
+### `stories`   
 (note: creation/deletion of stories handled on back-end, and therefore doesn't require an API)
 * `GET /stories/:id`
 
 
-`readstatus`
+### `readstatus`
 * `PATCH /api/:readStatus` - manipulate read/unread status
 
 ### Bonus:
 
-`feeds`
+### `feeds`
 * `GET /api/feeds/search?{query}` - feed search
 
-`stories`
+### `stories`
 * `GET /stories/search?{query}`
 
-`favorites`
+### `favorites`
 * `POST /api/favorites` - add a favorite story
 * `DELETE /api/favorites` - delete a favorite story
 
