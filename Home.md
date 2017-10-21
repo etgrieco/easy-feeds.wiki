@@ -1,4 +1,4 @@
-[EasyFeeds Heroku Link (non-functioning_](heroku-link-easy-feeds)
+[EasyFeeds Heroku Link (non-functioning)](heroku-link-easy-feeds)
 
 * [MVP List](https://github.com/etgrieco/Easy-Feeds/wiki/MVP-List)
 * [Wireframes](https://github.com/etgrieco/Easy-Feeds/wiki/Wireframes)
