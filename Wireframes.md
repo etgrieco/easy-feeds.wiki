@@ -28,12 +28,12 @@
 
 ![Search][search]
 
-[general]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/Dashboard.png?raw=true
-[sessionlanding]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/SessionLanding.png?raw=true
-[sessionform]:  https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/SessionModulo.png?raw=true
-[profile]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/Profile.png?raw=true
-[collections]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/Collections.png?raw=true
-[feeds]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/Feeds.png?raw=true
+[general]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/dashboard.png
+[sessionlanding]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/session-landing.png
+[sessionform]:  https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/session-modulo.png
+[profile]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/profile.png
+[collections]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/collections.png
+[feeds]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/feeds.png
 [story]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/Story.png?raw=true
 [search]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/Search.png?raw=true
 [discover]: https://raw.githubusercontent.com/etgrieco/app-academy-homework/master/proposal/hierarchy/Discover.png?raw=true
