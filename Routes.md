@@ -2,10 +2,10 @@
 
 ## Frontend Routes
 * `/latest `- all feeds, main dashboard
-* `/subscription/:subscriptionId` - view a specific feed
-* `/collection/:CollectionTitle` - view a specific collection
+* `/subscription/:subscriptionTitle` - view a specific subscription (index of stories + user's descriptive title for the feed)
+* `/collection/:CollectionTitle` - view a specific collection (index of stories)
 * `/entry/:storyId` - link to story pullout
-* `/reads` - bookmarked for reading later
+* `/bookmarks` - bookmarked for reading later
 * `/favorites` - favorites
 * `/discover` - feed search landing page
 * `/discover/search?{query}` - feed search
@@ -16,6 +16,7 @@
 * `GET /api/collections/` - returns user's collections info
 * `GET /api/stories/`- returns relevant stories
 * `GET /api/feeds/new` - returns new feeds for user to add
+* `GET /api/feeds/search?{query}` - feed search (for discover page)
 
 ### `subscriptions`
 * `POST /api/subscriptions` - add a subscription
@@ -28,17 +29,14 @@
 * `DELETE /api/collections/:id` - delete a collection
 
 ### `stories`   
-(note: creation/deletion of stories handled on back-end, and therefore doesn't require an API)
+(Note: Creation of stories is not handled by user-input. Instead, it it automatically created based off the feeds that are in the database)
 * `GET /stories/:id`
 
 
 ### `readstatus`
-* `PATCH /api/:readStatus` - manipulate read/unread status
+* `PATCH /api/:subscriptionId/:storyId/` - manipulate read/unread status
 
 ### Bonus:
-
-### `feeds`
-* `GET /api/feeds/search?{query}` - feed search
 
 ### `stories`
 * `GET /stories/search?{query}`
