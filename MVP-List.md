@@ -14,8 +14,7 @@ All features will include:
 ### 4. Feature 1: RSS Feeds
 * Users can add and view (index and show) RSS Feeds from a publishing website's RSS API
 
-Feeds Index
-
+** Index
 ![feeds-index][feeds-index]
 
 Feeds Show
