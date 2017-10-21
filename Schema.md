@@ -40,7 +40,7 @@ Example feed metadata:
 | `img_url` | string | not null |
 | `favicon_url` | string | not null |
 | `website_url` | string | not null |
-| `last_publish` | timestamp | |
+| `last_publish` | timestamp | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | |
 
