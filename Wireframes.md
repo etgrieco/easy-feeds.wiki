@@ -6,6 +6,9 @@
 
 ![story][story]
 
+# Collection Management
+![Collection Management][collection-mgmt]
+
 # Session Form
 
 ![Session Form][session-form]
@@ -30,3 +33,4 @@
 [story]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/story.png
 [search]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/bonus-search.png
 [discover]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/discover.png
+[collection-mgmt]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/collection-mgmt.png
