@@ -85,8 +85,7 @@
   },
   ui: {
     loading: false,
-    module: {}, //component goes here: login module, ArticleView module, etc.
-    dropdowns: []
+    popOutIsOpen: true
   },
   errors: {
     login: ["Incorrect username/password combination"],
