@@ -2,6 +2,10 @@
 
 ![General Wireframe][general]
 
+# Article
+
+![story][story]
+
 # Session Form
 
 ![Session Landing][sessionlanding]
@@ -10,15 +14,6 @@
 # User
 
 ![Profile][profile]
-
-# Dashboard/Collections/Feeds/Favorites
-
-![Collections][collections]
-![Feeds][feeds]
-
-# Article
-
-![story][story]
 
 # Discover (search for new feeds)
 
