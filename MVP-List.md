@@ -12,11 +12,20 @@ All features will include:
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 4. Feature 1: RSS Feeds
+* Users can add and view (index and show) RSS Feeds from a publishing website's RSS API
 
+### 5. Feature 2: Stories
+* Users can view (index and show) published stories from their library of RSS feeds. Stories are presented in an indexed format in chronological ordering. 
+* Individual article shows will display, at minimum, a story's title, image, description, and author in a nicely styled format. 
+* A link will also be provided to the story's associated URI.
 
-### 5. Feature 2: Articles
 ### 6. Feature 3: Collections
+* Users can organize RSS feeds into 'Collections' of feeds (e.g. 'World News', 'Technology', 'Cooking'). 
+* Users can create, delete, and edit (titles and associated feeds) collections
+* Collection contents are shown/indexed using the RSS Feed functionality (above)
+
 ### 7. Feature 4: Reads
+* Web App and Users can track the 'read' status of 
 
 ## Bonus Features
 * Favorites
