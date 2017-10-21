@@ -41,6 +41,9 @@ All features will include:
 * Users can edit a story's read status
 * Users can filter view of read and unread stories through the UI.
 
+![reads-filter][reads-filter]
+![reads-ui][reads-ui]
+
 ## Bonus Features
 * Favorites
 * Search
@@ -51,3 +54,5 @@ All features will include:
 [stories-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/stories-show.png
 [collections-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/collections/collections-index.png
 [collections-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/collections/collections-show.png
+[reads-filter]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/reads/reads-filter
+[reads-ui]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/reads/reads-ui
