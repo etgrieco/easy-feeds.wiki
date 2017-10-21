@@ -1,37 +1,51 @@
 # React Component Hierarchy
 
-## General
-* SearchHeader
-* NavSidebar
+## General Layout
 * MainPage
+* SearchBar
+  * StoriesSearch
+  * UserProfile
+* NavBar
+  * CollectionsIndex
+      * CollectionsIndexItem
+  * NewFeedButton
+* PopOut  
+(conditionally renders for story view and profile edit)
 
 ## Session Form
-* SessionFormContainer
-* SessionFormModulo
-
+* MainPage
+  * SessionFormContainer
+    * SessionFormModulo
 
 ## User
-* UserContainer
-  * UserDetailsForm
-  * UserImageForm
+* PopOut
+  * UserContainer
+    * UserDetailsForm
+      * UserImageForm
 
-## Dashboard/Collections/Feeds/Favorites
-* StoriesIndexContainer
-  * StoriesIndex
-    * StoryIndexItem
-      * StoryButtons
+## Dashboard
+* MainPage
+  * ViewHeader
+  * StoriesIndexContainer
+    * StoriesIndex
+      * StoryIndexItem
+        * StoryButtons
 
 ## Article
-* ArticleContainer
-  * ArticleView
-    * ArticleButtons (reuse StoryButtons?)
-  * BONUS: ArticleView multimedia support
+* PopOut
+  * ArticleContainer
+    * ArticleView
+      * ArticleButtons
 
 ## Discover (search for new feeds)
-* DiscoverIndexContainer
-  * DiscoverIndexItem
-    * SubscribeButton
+* MainPage
+  * DiscoverContainer
+  * DiscoverSearchInput
+    * DiscoverIndexContainer
+    * DiscoverIndexItem
+      * SubscribeButton
 
 ## BONUS: Search (search for key terms among stories)
-* SearchIndexContainer
-  * SearchIndexItem (possibly reuse StoryIndexItem, with different CSS stylings)
+* SearchBar
+  * SearchIndexContainer
+    * SearchIndexItem (possibly reuse StoryIndexItem, with different CSS stylings)
