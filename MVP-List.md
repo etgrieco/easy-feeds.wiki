@@ -25,7 +25,9 @@ All features will include:
 * Collection contents are shown/indexed using the RSS Feed functionality (above)
 
 ### 7. Feature 4: Reads
-* Web App and Users can track the 'read' status of 
+* Web app tracks (after story open/close) the 'read' status of articles
+* Users can edit a story's read status
+* Users can filter view of read and unread stories through the UI.
 
 ## Bonus Features
 * Favorites
