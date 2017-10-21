@@ -12,7 +12,8 @@ All features will include:
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 4. Feature 1: RSS Feeds
-* Users can add and view (index and show) RSS Feeds from a publishing website's RSS API
+* Users can add feeds from a publishing website's RSS API or through searching a third-party library of feeds
+* Users can view (index and show) RSS Feeds
     * Index  
     ![feeds-index][feeds-index]
     * Show  
@@ -47,8 +48,8 @@ Reads editing UI
 ![reads-ui][reads-ui]
 
 ## Bonus Features
-* Favorites
-* Search
+* Favorites: Users can add/remove favorites, and view stories based on favorites status
+* Search: Users can search among their stories for specific keywords
 
 [feeds-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-index.png
 [feeds-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-show.png
