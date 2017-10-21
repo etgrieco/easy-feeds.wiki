@@ -75,6 +75,7 @@ Subscription
 | id  |  integer |required |
 | user_id | integer | fk: User (required) |
 | feed_id | integer | fk: Feed (required)| |
+| title |  string | required |
 
 Collection  
 (unique user/subscription pair)
@@ -85,6 +86,8 @@ Collection
 | name | string | required |
 | user_id | integer | fk: User  |
 | subscription_id | integer | fk: Subscription |
+
+Bonus
 
 Favorite  
 (unique user/story pair)
