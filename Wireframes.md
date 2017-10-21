@@ -12,7 +12,7 @@
 
 # User
 
-![Profile][profile]
+![Profile][user]
 
 # Discover (search for new feeds)
 
@@ -24,7 +24,7 @@
 
 [general]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/dashboard.png
 [session-form]:  https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/session-form.png
-[profile]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/profile.png
+[user]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/user.png
 [collections]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/collections.png
 [feeds]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/feeds.png
 [story]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/story.png
