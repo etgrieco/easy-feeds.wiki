@@ -37,10 +37,10 @@
 
 ### Bonus:
 
-### `stories`
+#### `stories`
 * `GET /stories/search?{query}`
 
-### `favorites`
+#### `favorites`
 * `POST /api/favorites` - add a favorite story
 * `DELETE /api/favorites` - delete a favorite story
 
