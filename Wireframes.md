@@ -34,6 +34,6 @@
 [profile]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/profile.png
 [collections]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/collections.png
 [feeds]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/feeds.png
-[story]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/Story.png?raw=true
-[search]: https://github.com/etgrieco/app-academy-homework/blob/master/proposal/hierarchy/Search.png?raw=true
-[discover]: https://raw.githubusercontent.com/etgrieco/app-academy-homework/master/proposal/hierarchy/Discover.png?raw=true
+[story]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/story.png
+[search]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/bonus-search.png
+[discover]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/discover.png
