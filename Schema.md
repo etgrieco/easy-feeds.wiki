@@ -68,7 +68,7 @@ Example story metadata:
 |  `summary` | string   | not null  |
 |  `link_url`  | string   |  not null |
 |  `img_url`  | string   |  not null |
-|  `feed_id`  | integer   | not null, fk: Feed |
+|  `feed_id`  | integer   | not null, fk |
 | `pub_date` | datetime | not null  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | |
@@ -101,10 +101,11 @@ Example story metadata:
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | |
 
+* `subscription_id` references `subscriptions`
+* `subscriber_id` references `users`
 * index on `[:subscription_id, :subscriber_id] unique: true`
 
 ## `read_status`
-(unique user/story pair)
 
 | key | type | note |
 | --- | --- | --- |
@@ -115,11 +116,13 @@ Example story metadata:
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | |
 
+* `reader_id` references `users`
+* `story_id` references `stories`
 * index on `[:reader_id, :story_id], unique: true`
 
-# Bonus
+## Potential bonus schema features:
 
-## `favorite`  
+### `favorite`  
 (unique user/story pair)
 
 | key | type | note |
@@ -129,7 +132,7 @@ Example story metadata:
 | story_id | integer | fk: Story (required) | |
 
 
-## `topic`
+### `topic`
 
 | key | type | note |
 | --- | --- | --- |
