@@ -13,9 +13,7 @@
 ## API Endpoints
 ### `feeds`
 * `GET /api/feeds/` - returns user's feeds data
-* `GET /api/collections/` - returns user's collections info
-* `GET /api/stories/`- returns relevant stories
-* `GET /api/feeds/new` - returns new feeds for user to add
+* `POST /api/feeds/` - adds feed when user provides direct RSS URI
 * `GET /api/feeds/search?{query}` - feed search (for discover page)
 
 ### `subscriptions`
@@ -24,6 +22,7 @@
 * `DELETE /api/subscriptions/:id` - delete a subscription
 
 ### `collections`
+* `GET /api/collections/` - returns user's collections info
 * `POST /api/collections` - create a collection of feeds
 * `PATCH /api/collections/:id` - update a collection's properties (i.e. title) & subscriptions (belonging feeds)
 * `DELETE /api/collections/:id` - delete a collection
