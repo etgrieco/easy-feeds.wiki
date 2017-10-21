@@ -20,8 +20,11 @@ All features will include:
 
 ### 5. Feature 2: Stories
 * Users can view (index and show) published stories from their library of RSS feeds. Stories are presented in an indexed format in chronological ordering. 
-    * Index
-    * Show
+    * Index  
+    ![stories-index][stories-index]
+    * Show  
+    ![stories-show][stories-show]
+
 * Individual article shows will display, at minimum, a story's title, image, description, and author in a nicely styled format. 
 * A link will also be provided to the story's associated URI.
 
@@ -41,3 +44,5 @@ All features will include:
 
 [feeds-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-index.png
 [feeds-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-show.png
+[stories-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/stories-index.png
+[stories-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/stories-show.png
