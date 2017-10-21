@@ -4,13 +4,15 @@
 
 | key  | type  | note  |
 |---|---|---|
-|  id | integer  | required  |
-| password_digest  |  integer | required   |
-| session_token | integer  |  required  |
-| email|  string  |  required, unique   |
-| first_name | string  | required  |
-| last_name | string |  |
-| img_url | string |  | |
+|  `id` | integer  | pk, not null  |
+| `email` |  string  |  not null, unique, indexed |
+| ` first_name` | string  | not null  |
+| `last_name` | string |  |
+| `img_url` | string | not null |
+| `password_digest`  |  integer | not null  |
+| `session_token` | integer  |  not null, unique, indexed  |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
 
 ## `feed`
 
@@ -31,14 +33,16 @@ Example feed metadata:
 
 | key | type | note |
 | --- | --- | --- |
-| id | integer | required |
-| title | string | required |
-| rss_url | string | unique |
-| description | string | |
-| img_url | string | |
-| favicon_url | string | |
-| website_url | string | |
-| last_updated | timestamp | | |
+| `id` | integer | pk, not null |
+| `title` | string | not null |
+| `rss_url` | string | not null, unique |
+| `description` | string | not null |
+| `img_url` | string | not null |
+| `favicon_url` | string | not null |
+| `website_url` | string | not null |
+| `last_publish` | timestamp | |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
 
 ## `story`
 
@@ -57,36 +61,47 @@ Example story metadata:
 
 | key | type | note |
 | --- | --- | --- |
-| id  | integer | required  |
-| title | string |  required |
-| author | string |  |
-|  description  | string   |   |
-|  summary  | string   |   |
-|  link_url  | string   |   |
-|  img_url  | string   |   |
-|  feed_id  | integer   | fk: Feed (required) |
-| pub_date | timestamp |  | |
+| `id`  | integer | pk, not null  |
+| `title` | string |  not null |
+| `author` | string | not null |
+|  `description`  | string   | not null  |
+|  `summary` | string   | not null  |
+|  `link_url`  | string   |  not null |
+|  `img_url`  | string   |  not null |
+|  `feed_id`  | integer   | not null, fk: Feed |
+| `pub_date` | datetime | not null  |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
+
+* `feed_id` references `feeds`
 
 ## `subscription` 
-(unique user/feed pair)
-
 
 | key | type | note |
 | --- | --- | --- |
-| id  |  integer |required |
-| user_id | integer | fk: User (required) |
-| feed_id | integer | fk: Feed (required)| |
-| title |  string | required |
+| `id`  |  integer | pk, not null |
+| `subscriber_id` | integer | fk, indexed not null |
+| `feed_id` | integer | fk, indexed not null |
+| `title` |  string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
+
+* `subscriber_id` references `users`
+* `feed_id` references `feeds`
+* index on `[:subscriber_id, :feed_id], unique: true`
 
 ## `collection`  
-(unique user/subscription pair)
 
 | key | type | note |
 | --- | --- | --- |
-| id | integer | required  |
-| name | string | required |
-| user_id | integer | fk: User  |
-| subscription_id | integer | fk: Subscription |
+| `id` | integer | pk, not null  |
+| `name` | string | not null |
+| `subscriber_id` | integer | fk, indexed not null  |
+| `subscription_id` | integer | fk, indexed not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
+
+* index on `[:subscription_id, :subscriber_id] unique: true`
 
 ## `read_status`
 (unique user/story pair)
@@ -94,9 +109,13 @@ Example story metadata:
 | key | type | note |
 | --- | --- | --- |
 | id  |  integer |required |
-| read | boolean | |
-| user_id | integer | fk: User (required) |
-| story_id | integer | fk: Story (required) | |
+| read | boolean | not null |
+| reader_id | integer | fk, not null |
+| story_id | integer | fk, not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
+
+* index on `[:reader_id, :story_id], unique: true`
 
 # Bonus
 
