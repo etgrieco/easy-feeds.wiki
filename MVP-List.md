@@ -56,5 +56,5 @@ Reads editing UI
 [stories-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/stories-show.png
 [collections-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/collections/collections-index.png
 [collections-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/collections/collections-show.png
-[reads-filter]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/reads/reads-filter
-[reads-ui]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/reads/reads-ui
+[reads-filter]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/reads/reads-filter.png
+[reads-ui]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/reads/reads-ui.png
