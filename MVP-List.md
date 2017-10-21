@@ -33,7 +33,7 @@ All features will include:
     * Index (in a navigation bar)  
    ![collections-index][collections-index]
     * Show  
-   ![collections-show[collections-show]
+   ![collections-show][collections-show]
 * Collection contents are shown/indexed using the RSS Feed functionality (see above)
 
 ### 7. Feature 4: Reads
@@ -49,5 +49,5 @@ All features will include:
 [feeds-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-show.png
 [stories-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/stories-index.png
 [stories-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/stories-show.png
-[collections-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/collections-index.png
-[collections-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/collections-show.png
+[collections-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/collections/collections-index.png
+[collections-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/collections/collections-show.png
