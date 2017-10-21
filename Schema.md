@@ -1,4 +1,6 @@
-User:
+# MVPs
+
+## `user`:
 
 | key  | type  | note  |
 |---|---|---|
@@ -10,7 +12,7 @@ User:
 | last_name | string |  |
 | img_url | string |  | |
 
-Feed
+## `feed`
 
 Example feed metadata:
 
@@ -36,10 +38,9 @@ Example feed metadata:
 | img_url | string | |
 | favicon_url | string | |
 | website_url | string | |
-| topic_id | integer | fk: Topic (optional)|
 | last_updated | timestamp | | |
 
-Story
+## `story`
 
 Example story metadata:
 
@@ -66,7 +67,7 @@ Example story metadata:
 |  feed_id  | integer   | fk: Feed (required) |
 | pub_date | timestamp |  | |
 
-Subscription    
+## `subscription` 
 (unique user/feed pair)
 
 
@@ -77,7 +78,7 @@ Subscription
 | feed_id | integer | fk: Feed (required)| |
 | title |  string | required |
 
-Collection  
+## `collection`  
 (unique user/subscription pair)
 
 | key | type | note |
@@ -87,18 +88,7 @@ Collection
 | user_id | integer | fk: User  |
 | subscription_id | integer | fk: Subscription |
 
-Bonus
-
-Favorite  
-(unique user/story pair)
-
-| key | type | note |
-| --- | --- | --- |
-| id  |  integer | required|
-| user_id | integer | fk: User (required) |
-| story_id | integer | fk: Story (required) | |
-
-ReadStatus
+## `read_status`
 (unique user/story pair)
 
 | key | type | note |
@@ -108,9 +98,19 @@ ReadStatus
 | user_id | integer | fk: User (required) |
 | story_id | integer | fk: Story (required) | |
 
+# Bonus
+
+## `favorite`  
+(unique user/story pair)
+
+| key | type | note |
+| --- | --- | --- |
+| id  |  integer | required|
+| user_id | integer | fk: User (required) |
+| story_id | integer | fk: Story (required) | |
 
 
-Topic
+## `topic`
 
 | key | type | note |
 | --- | --- | --- |
