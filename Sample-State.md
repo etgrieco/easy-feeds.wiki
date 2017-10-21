@@ -63,6 +63,10 @@
     },
     // Below for purposes of searching for, browsing, and adding new feeds
     discoveries: {
+      feedSearch: {
+        results: [21, 34, 19, 211, 7] // feed ids
+      }
+      // more advanced search mechanisms, possibly for bonus features
       topics: {
         23: {
           id: 23,
@@ -75,9 +79,6 @@
           feeds: [91, 119, 19, 36, 51]
         },
       },
-      feedSearch: {
-        results: [21, 34, 19, 211, 7] // feed ids
-      }
     }
     // additional bonus for searching stories among subscribed feeds
     storiesSearches: {
