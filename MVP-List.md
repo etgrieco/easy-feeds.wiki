@@ -15,7 +15,7 @@ All features will include:
 * Users can add and view (index and show) RSS Feeds from a publishing website's RSS API
 
 Feeds Index
-![feeds-index](https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-index.png)
+![feeds-index](feeds-index)
 
 Feeds Show
 
@@ -37,3 +37,5 @@ Feeds Show
 ## Bonus Features
 * Favorites
 * Search
+
+[feeds-index](https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-index.png)
