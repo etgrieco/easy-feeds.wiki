@@ -41,7 +41,9 @@ All features will include:
 * Users can edit a story's read status
 * Users can filter view of read and unread stories through the UI.
 
-![reads-filter][reads-filter]
+Reads viewing filter  
+![reads-filter][reads-filter]  
+Reads editing UI  
 ![reads-ui][reads-ui]
 
 ## Bonus Features
