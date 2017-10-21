@@ -54,14 +54,13 @@
         title: "Cooking",
         feed_ids: [14, 1, 33]
       },
-
       2: {
         id: 2,
         title: "Technology",
         feed_ids: [3, 12, 16]
       }
     },
-    // Below for purposes of searching for, browsing, and adding new feeds
+    // 'discoveries' purposes of searching for, browsing, and adding new feeds
     discoveries: {
       feedSearch: {
         results: [21, 34, 19, 211, 7] // feed ids
@@ -80,7 +79,6 @@
         },
       },
     }
-    // additional bonus for searching stories among subscribed feeds
     storiesSearches: {
       results: [23, 19, 191] // story ids
     }
