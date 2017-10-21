@@ -14,6 +14,11 @@ All features will include:
 ### 4. Feature 1: RSS Feeds
 * Users can add and view (index and show) RSS Feeds from a publishing website's RSS API
 
+Feeds Index
+![feeds-index](https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-index.png)
+
+Feeds Show
+
 ### 5. Feature 2: Stories
 * Users can view (index and show) published stories from their library of RSS feeds. Stories are presented in an indexed format in chronological ordering. 
 * Individual article shows will display, at minimum, a story's title, image, description, and author in a nicely styled format. 
