@@ -24,14 +24,17 @@ All features will include:
     ![stories-index][stories-index]
     * Show  
     ![stories-show][stories-show]
-
-* Individual article shows will display, at minimum, a story's title, image, description, and author in a nicely styled format. 
+* Individual article shows will display, at minimum, a story's title, image, description, and author in a nicely styled format.
 * A link will also be provided to the story's associated URI.
 
 ### 6. Feature 3: Collections
 * Users can organize RSS feeds into 'Collections' of feeds (e.g. 'World News', 'Technology', 'Cooking'). 
 * Users can create, delete, and edit (titles and associated feeds) collections
-* Collection contents are shown/indexed using the RSS Feed functionality (above)
+    * Index (in a navigation bar)  
+   ![collections-index][collections-index]
+    * Show  
+   ![collections-show[collections-show]
+* Collection contents are shown/indexed using the RSS Feed functionality (see above)
 
 ### 7. Feature 4: Reads
 * Web app tracks (after story open/close) the 'read' status of articles
@@ -46,3 +49,5 @@ All features will include:
 [feeds-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/feeds/feeds-show.png
 [stories-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/stories-index.png
 [stories-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/stories-show.png
+[collections-index]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/collections-index.png
+[collections-show]: https://github.com/etgrieco/EasyFeeds/raw/master/docs/feature-images/stories/collections-show.png
