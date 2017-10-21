@@ -29,7 +29,7 @@
 * `DELETE /api/collections/:id` - delete a collection
 
 ### `stories`   
-(Note: Creation of stories is not handled directly by user-input. Instead, it it automatically created on the back-end. When a user refreshes a feed, this will trigger a fetch from the RSS API. Then, new stories are added to the database automatically. Once this is complete, new stories from refreshed feed(s) are sent to the user, with the associated data, such as feed association & the user's read status.)
+(Note: Creation of stories is not handled directly by user-input. Instead, it it automatically created on the back-end. When a user refreshes a feed, this will trigger a back-end fetch from another website's RSS API. Then, new stories are added to the database automatically. Once this is complete, new stories from refreshed feed(s) are sent to the user, with the associated data, such as feed association & the user's read status.)
 
 * `GET /feeds/:feedId/stories/`
 
