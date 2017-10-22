@@ -45,6 +45,15 @@
     * DiscoverIndexItem
       * SubscribeButton
 
+## Collections
+* NavBar
+  * CollectionsIndexContainer
+  * SettingsToggleButton
+  * CollectionsIndex
+    * CollectionsIndexItem
+      * CollectionTitleInput
+      * DeleteButton
+
 ## BONUS: Search (search for key terms among stories)
 * SearchBar
   * SearchIndexContainer
