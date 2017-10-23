@@ -18,6 +18,16 @@ Bonus FE Routes:
 * `/favorites` - favorites
 
 ## API Endpoints
+
+### `users`
+* `GET /api/users`
+* `POST /api/users`
+* `PATCH /api/users`
+
+### `session`
+* `POST /api/session`
+* `DELETE /api/session`
+
 ### `feeds`
 * `GET /api/feeds/` - returns user's feed data
 * `POST /api/feeds/` - adds feed when user provides direct RSS URI
