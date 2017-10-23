@@ -3,10 +3,10 @@
 ## Frontend Routes
 * `/latest `- all feeds, main dashboard
 * `/subscriptions/:subscriptionTitle` - view a specific subscription (index of stories + user's descriptive title for the feed)
-* `/subscription/:subscriptionTitle/edit` - view a subscription's properties show page
-* `/collection/:CollectionTitle` - view a specific collection (index of stories)
+* `/subscriptions/organize` - landing page to organize subscriptions
+* `/collections/:CollectionTitle` - view a specific collection (index of stories)
 * `/collections/organize` - landing page to organize collections
-* `/entry/:storyId` - link to story pullout
+* `/entries/:storyId` - link to story pullout
 * `/discover` - feed search landing page
 * `/discover/search?{query}` - feed search
 
