@@ -1,11 +1,14 @@
 # EasyFeeds Routes
 
 ## Frontend Routes
+* `/login`
+* `/signup`
+* `/account/profile` - show/edit account information
 * `/latest `- all feeds, main dashboard
-* `/subscriptions/:subscriptionTitle` - view a specific subscription (index of stories + user's descriptive title for the feed)
-* `/subscriptions/organize` - landing page to organize subscriptions
+* `/subscriptions/:subscriptionTitle` - show a specific subscription
+* `/subscriptions/organize` - landing page to edit/delete subscriptions
 * `/collections/:CollectionTitle` - view a specific collection (index of stories)
-* `/collections/organize` - landing page to organize collections
+* `/collections/organize` - landing page to edit/delete collections
 * `/entries/:storyId` - link to story pullout
 * `/discover` - feed search landing page
 * `/discover/search?{query}` - feed search
