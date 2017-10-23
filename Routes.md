@@ -29,18 +29,22 @@ Bonus FE Routes:
 * `DELETE /api/session`
 
 ### `feeds`
-* `GET /api/feeds/` - returns user's feed data
+* `GET /api/feeds/` - returns feed data (read/unread status is user-restricted)
 * `POST /api/feeds/` - adds feed when user provides direct RSS URI
 * `GET /api/feeds/search?{query}` - feed search (for discover page)
 
 ### `subscriptions`
+Note: all subscriptions are user-restricted
+* `POST /api/subscriptions` - fetch subscription properties
 * `POST /api/subscriptions` - add a subscription
 * `PATCH /api/subscriptions/:id` - edit a subscription
 * `DELETE /api/subscriptions/:id` - delete a subscription
 
 ### `collections`
-* `GET /api/collections/` - returns user's collections info
+Note: all collections are user-restricted
+* `GET /api/collections` - returns user's entire collections info
 * `POST /api/collections` - create a collection of feeds
+* `GET /api/collections/:id` - return specific collections info
 * `PATCH /api/collections/:id` - update a collection's properties (i.e. title) & subscriptions (belonging feeds)
 * `DELETE /api/collections/:id` - delete a collection
 
