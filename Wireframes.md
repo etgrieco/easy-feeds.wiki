@@ -2,7 +2,7 @@
 
 ![General Wireframe][general]
 
-# Article
+# Story
 
 ![story][story]
 
