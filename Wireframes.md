@@ -6,6 +6,9 @@
 
 ![story][story]
 
+# Feeds Management
+![feeds management][feeds-mgmt]
+
 # Collection Management
 ![Collection Management][collection-mgmt]
 
@@ -34,3 +37,4 @@
 [search]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/bonus-search.png
 [discover]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/discover.png
 [collection-mgmt]: https://raw.githubusercontent.com/etgrieco/EasyFeeds/master/docs/wireframe-images/collection-mgmt.png
+[feeds-mgmt]: https://github.com/etgrieco/EasyFeeds/blob/master/docs/wireframe-images/feeds-mgmt.png
