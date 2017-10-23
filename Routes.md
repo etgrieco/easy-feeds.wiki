@@ -2,17 +2,21 @@
 
 ## Frontend Routes
 * `/latest `- all feeds, main dashboard
-* `/subscription/:subscriptionTitle` - view a specific subscription (index of stories + user's descriptive title for the feed)
+* `/subscriptions/:subscriptionTitle` - view a specific subscription (index of stories + user's descriptive title for the feed)
+* `/subscription/:subscriptionTitle/edit` - view a subscription's properties show page
 * `/collection/:CollectionTitle` - view a specific collection (index of stories)
+* `/collections/organize` - landing page to organize collections
 * `/entry/:storyId` - link to story pullout
-* `/bookmarks` - bookmarked for reading later
-* `/favorites` - favorites
 * `/discover` - feed search landing page
 * `/discover/search?{query}` - feed search
 
+Bonus FE Routes:
+* `/bookmarks` - bookmarked for reading later
+* `/favorites` - favorites
+
 ## API Endpoints
 ### `feeds`
-* `GET /api/feeds/` - returns user's feeds data
+* `GET /api/feeds/` - returns user's feed data
 * `POST /api/feeds/` - adds feed when user provides direct RSS URI
 * `GET /api/feeds/search?{query}` - feed search (for discover page)
 
@@ -30,15 +34,15 @@
 ### `stories`   
 (Note: Creation of stories is not handled directly by user-input. Instead, it it automatically created on the back-end. When a user refreshes a feed, this will trigger a back-end fetch from another website's RSS API. Then, new stories are added to the database automatically. Once this is complete, new stories from refreshed feed(s) are sent to the user, with the associated data, such as feed association & the user's read status.)
 
-* `GET /feeds/:feedId/stories/`
+* `GET /api/feeds/:feedId/stories/`
 
 ### `readstatus`
 * `PATCH /api/stories/:storyId/readstatus` - manipulate read/unread status
 
-### Bonus:
+### Bonus API:
 
 #### `stories`
-* `GET /stories/search?{query}`
+* `GET /api/stories/search?{query}`
 
 #### `favorites`
 * `POST /api/favorites` - add a favorite story
