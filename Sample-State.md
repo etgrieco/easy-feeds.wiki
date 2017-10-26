@@ -48,6 +48,9 @@
         description: "This is a description of the feed"
       }
     },
+    subscriptions: {
+      { 1: "Custom Title for Feed" }
+    },
     collections: {
       1: {
         id: 1,
