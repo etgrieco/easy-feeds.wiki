@@ -35,12 +35,12 @@ Note: user information is session-restricted, so ids in path are unnecessary
 * `POST /api/feeds/` - adds feed (data: RSS URI)
 * `GET /api/feeds/search?{query}` - search among db's existing feeds (for discover page)
 
-~~### `subscriptions`
+### ~~`subscriptions`~~
 Note: all subscriptions are user-restricted
 * `POST /api/subscriptions` - fetch subscription properties
 * `POST /api/subscriptions` - add a subscription
 * `PATCH /api/subscriptions/:id` - edit a subscription
-* `DELETE /api/subscriptions/:id` - delete a subscription~~ can be handled through current_user's feeds?
+* `DELETE /api/subscriptions/:id` - delete a subscription 
 
 ### `collections`
 Note: all collections are user-restricted
