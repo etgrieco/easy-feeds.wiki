@@ -49,7 +49,8 @@
       }
     },
     subscriptions: {
-      { 1: "Custom Title for Feed" }
+      { 1: {title: "Custom Title for Feed 1"} },
+      { 2: {title: "Custom Title for Feed 2"} }
     },
     collections: {
       1: {
