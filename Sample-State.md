@@ -13,7 +13,9 @@
         link: "http://thebakingmaster.com/story/baking-a-cake.html",
         feed_id: 14,
         current_user_favorites: true,
-        current_user_read: false
+        current_user_read: false,
+        subscription_title: "My custom title",
+        subscription_id: 17
       },
       13: {
         id: 13,
@@ -26,6 +28,8 @@
         feed_id: 3,
         current_user_favorites: false,
         current_user_read: false
+        subscription_title: "My custom title",
+        subscription_id: 18
       }
     },
     feeds: {
@@ -47,10 +51,6 @@
         stories [3],
         description: "This is a description of the feed"
       }
-    },
-    subscriptions: {
-      { 1: {subscription_title: "Custom Title for Feed 1", subscription_id: 17} },
-      { 2: {subscription_title: "Custom Title for Feed 2", subscription_id: 17} }
     },
     collections: {
       1: {
