@@ -14,8 +14,6 @@
         feed_id: 14,
         current_user_favorites: true,
         current_user_read: false,
-        subscription_title: "My custom title",
-        subscription_id: 17
       },
       13: {
         id: 13,
@@ -28,8 +26,6 @@
         feed_id: 3,
         current_user_favorites: false,
         current_user_read: false
-        subscription_title: "My custom title",
-        subscription_id: 18
       }
     },
     feeds: {
@@ -40,7 +36,9 @@
         link_url: "http://everydayhacking.com",
         unread_count: 8,
         stories: [13],
-        description: "This is a description of the feed"
+        description: "This is a description of the feed",
+        subscription_title: "My custom title",
+        subscription_id: 17
       },
       14: {
         id: 14,
@@ -49,7 +47,9 @@
         link_url: "http://thebakingmaster.com",
         unread_count: 21,
         stories [3],
-        description: "This is a description of the feed"
+        description: "This is a description of the feed",
+        subscription_title: "My custom title",
+        subscription_id: 18
       }
     },
     collections: {
