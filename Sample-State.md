@@ -2,6 +2,30 @@
 ```javascript
 {
   entities: {
+    feeds: {
+      3: {
+        id: 3,
+        title: "Everyday Hacking",
+        favicon_url: "favicons/31342.jpg",
+        website_url: "http://everydayhacking.com",
+        unread_count: 8,
+        stories: [13],
+        description: "This is a description of the feed",
+        subscription_title: "My custom title",
+        subscription_id: 17
+      },
+      14: {
+        id: 14,
+        title: "The Baking Master",
+        favicon_url: "favicons/12354.jpg",
+        website_url: "http://thebakingmaster.com",
+        unread_count: 21,
+        stories [3],
+        description: "This is a description of the feed",
+        subscription_title: "My custom title",
+        subscription_id: 18
+      }
+    },
     stories: {
       1: {
         id: 1,
@@ -26,30 +50,6 @@
         feed_id: 3,
         current_user_favorites: false,
         current_user_read: false
-      }
-    },
-    feeds: {
-      3: {
-        id: 3,
-        title: "Everyday Hacking",
-        favicon_url: "favicons/31342.jpg",
-        website_url: "http://everydayhacking.com",
-        unread_count: 8,
-        stories: [13],
-        description: "This is a description of the feed",
-        subscription_title: "My custom title",
-        subscription_id: 17
-      },
-      14: {
-        id: 14,
-        title: "The Baking Master",
-        favicon_url: "favicons/12354.jpg",
-        website_url: "http://thebakingmaster.com",
-        unread_count: 21,
-        stories [3],
-        description: "This is a description of the feed",
-        subscription_title: "My custom title",
-        subscription_id: 18
       }
     },
     collections: {
