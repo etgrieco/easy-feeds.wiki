@@ -3,97 +3,91 @@
 {
   entities: {
     feeds: {
-      3: {
-        id: 3,
-        title: "Everyday Hacking",
-        favicon_url: "favicons/31342.jpg",
-        website_url: "http://everydayhacking.com",
-        unread_count: 8,
-        stories: [13],
-        description: "This is a description of the feed",
-        subscription_title: "My custom title",
-        subscription_id: 17
-      },
-      14: {
-        id: 14,
-        title: "The Baking Master",
-        favicon_url: "favicons/12354.jpg",
-        website_url: "http://thebakingmaster.com",
-        unread_count: 21,
-        stories [3],
-        description: "This is a description of the feed",
-        subscription_title: "My custom title",
-        subscription_id: 18
-      }
-    },
-    stories: {
-      1: {
-        id: 1,
-        title: "Baking a cake",
-        img_url: "story-header-gif",
-        author: "Lenny Knowsitall",
-        description: "Many people say that baking a cake is hard, but...",
-        summary: "This is a summary",
-        link: "http://thebakingmaster.com/story/baking-a-cake.html",
-        feed_id: 14,
-        current_user_favorites: true,
-        current_user_read: false,
-      },
-      13: {
-        id: 13,
-        title: "Jailbreak your iPhone"
-        img_url: "story-header-jpeg",
-        author: "Lara Croft",
-        description: "This is how you can jailbreak your iPhone",
-        summary: "This is a summary",
-        link: "http://everydayhacking.com/jailbreak-iphone.html",
-        feed_id: 3,
-        current_user_favorites: false,
-        current_user_read: false
-      }
-    },
-    collections: {
-      1: {
-        id: 1,
-        title: "Cooking",
-        feed_ids: [14, 1, 33]
-      },
-      2: {
-        id: 2,
-        title: "Technology",
-        feed_ids: [3, 12, 16]
-      }
-    },
-    // 'discoveries' purposes of searching for, browsing, and adding new feeds
-    discoveries: {
-      feedSearch: {
-        results: [21, 34, 19, 211, 7] // feed ids
-      }
-      // more advanced search mechanisms, possibly for bonus features
-      topics: {
-        23: {
-          id: 23,
-          topic: "Sports",
-          feeds: [117, 211, 98]
-        },
+      byId: {
         3: {
           id: 3,
-          topic: "Arts",
-          feeds: [91, 119, 19, 36, 51]
+          title: "Everyday Hacking",
+          favicon_url: "favicons/31342.jpg",
+          website_url: "http://everydayhacking.com",
+          unread_count: 8,
+          description: "This is a description of the feed",
+          subscription_title: "My custom title",
+          subscription_id: 17
+          stories: [13],
+        },
+        14: {
+          id: 14,
+          title: "The Baking Master",
+          favicon_url: "favicons/12354.jpg",
+          website_url: "http://thebakingmaster.com",
+          unread_count: 21,
+          description: "This is a description of the feed",
+          subscription_title: "My custom title",
+          subscription_id: 18
+          stories: [3],
+        }
+      },
+      allSubIds: [3, 14],
+      // for discovering new feeds
+      results: []
+    },
+    stories: {
+      byId: {
+        1: {
+          id: 1,
+          title: "Baking a cake",
+          img_url: "story-header-gif",
+          author: "Lenny Knowsitall",
+          description: "Many people say that baking a cake is hard, but...",
+          summary: "This is a summary",
+          link: "http://thebakingmaster.com/story/baking-a-cake.html",
+          feed: 14
+          current_user_favorites: true,
+          current_user_read: false,
+        },
+        13: {
+          id: 13,
+          title: "Jailbreak your iPhone"
+          img_url: "story-header-jpeg",
+          author: "Lara Croft",
+          description: "This is how you can jailbreak your iPhone",
+          summary: "This is a summary",
+          link: "http://everydayhacking.com/jailbreak-iphone.html",
+          feed: 3,
+          current_user_favorites: false,
+          current_user_read: false
         },
       },
-    }
-    storiesSearches: {
-      results: [23, 19, 191] // story ids
-    }
+      allIds: [1, 13],
+      //bonus feature: stories search
+      results: []
+    },
+    collections: {
+      byId {
+        1: {
+          id: 1,
+          title: "Cooking",
+          feed_ids: [14, 1, 33]
+        },
+        2: {
+          id: 2,
+          title: "Technology",
+          feed_ids: [3, 12, 16]
+        }
+      },
+      allIds: [1, 2]
+    },
+  },
+  loading: {
+    messages: []
   },
   ui: {
     loading: false,
     popOutIsOpen: true
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    searchForm: ["Search cannot be blank"]
+    session: ["Incorrect username/password combination"],
+    feeds: ["Search cannot be blank"]
   },
   session: {
     id: 42,
