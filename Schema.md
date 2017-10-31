@@ -100,7 +100,7 @@ Example story metadata:
 * `subscriber_id` references `users`
 * index on `[:name, :subscriber_id] unique: true`
 
-## 'collection_assignment'
+## `collection_assignment`
 
 | key | type | note |
 | --- | --- | --- |
@@ -110,6 +110,7 @@ Example story metadata:
 | `updated_at` | datetime | not null | |
 * `subscription_id` references `subscriptions`
 * `collection_id` references `collections`
+* `subscriptions` without `collection_assignments` are destroyed
 
 ## `read_status`
 
