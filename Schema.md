@@ -96,14 +96,20 @@ Example story metadata:
 | --- | --- | --- |
 | `id` | integer | pk, not null  |
 | `name` | string | not null |
-| `subscriber_id` | integer | fk, indexed not null  |
+| `reader_id` | integer | fk, indexed not null  |
+* `subscriber_id` references `users`
+* index on `[:name, :subscriber_id] unique: true`
+
+## 'collection_assignment'
+
+| key | type | note |
+| --- | --- | --- |
 | `subscription_id` | integer | fk, indexed not null |
+| `collection_id` | integer | fk, indexed not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | |
-
 * `subscription_id` references `subscriptions`
-* `subscriber_id` references `users`
-* index on `[:subscription_id, :subscriber_id] unique: true`
+* `collection_id` references `collections`
 
 ## `read_status`
 
