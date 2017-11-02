@@ -96,8 +96,8 @@ Example story metadata:
 | --- | --- | --- |
 | `id` | integer | pk, not null  |
 | `name` | string | not null |
-| `reader_id` | integer | fk, indexed not null  |
-* `subscriber_id` references `users`
+| `creator_id` | integer | fk, indexed not null  |
+* `creator_id` references `users`
 * index on `[:name, :subscriber_id] unique: true`
 
 ## `collection_assignment`
