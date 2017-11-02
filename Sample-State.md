@@ -1,5 +1,6 @@
 *State Shape*
 ```javascript
+
 {
   entities: {
     feeds: {
@@ -14,6 +15,7 @@
           subscription_title: "My custom title",
           subscription_id: 17
           stories: [13],
+          collections: [2]
         },
         14: {
           id: 14,
@@ -25,9 +27,9 @@
           subscription_title: "My custom title",
           subscription_id: 18
           stories: [3],
+          collections: [1]
         }
       },
-      allSubIds: [3, 14],
       // for discovering new feeds
       results: []
     },
@@ -43,7 +45,7 @@
           link: "http://thebakingmaster.com/story/baking-a-cake.html",
           feed: 14
           current_user_favorites: true,
-          current_user_read: false,
+          current_user_read: false
         },
         13: {
           id: 13,
@@ -58,7 +60,6 @@
           current_user_read: false
         },
       },
-      allIds: [1, 13],
       //bonus feature: stories search
       results: []
     },
@@ -82,17 +83,22 @@
     messages: []
   },
   ui: {
-    loading: false,
-    popOutIsOpen: true
+    // used for popout component
+    component: null
   },
   errors: {
     session: ["Incorrect username/password combination"],
     feeds: ["Search cannot be blank"]
   },
   session: {
-    id: 42,
-    username: "muhammed360",
-    img_url: "imagefarm.org/photo/face-pic.png"
+    currentUser: {
+      id: 42,
+      username: "muhammed360",
+      img_url: "imagefarm.org/photo/face-pic.png"
+    },
+    // latest stories feed
+    latest: [34, 65, 12],
+    subscriptions: [3, 14]
   },
-};
+}
 ```
